@@ -16,7 +16,6 @@ por defecto apunta a `jmenachocntx.github.io/EntretenimientoCONTAX/`). No es un 
 
 ## Cómo está armado (archivos principales)
 - `index.html` — TODA la app actual (HTML + CSS + JS en un solo archivo, ~1,6 MB). Versión visible en el título: «Party Hub v59».
-- `party_hub_full.html` — versión vieja y más chica (~40 KB), sin Firebase. No es la que se publica; parece un respaldo.
 - `CNAME` — dominio propio.
 - No hay README, ni reglas de base de datos en el repo.
 
