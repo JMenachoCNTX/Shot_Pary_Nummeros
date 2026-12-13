@@ -15,7 +15,7 @@ Proyecto de entretenimiento de **NUMMEROS** (aparece la marca CONTAX en el códi
 por defecto apunta a `jmenachocntx.github.io/EntretenimientoCONTAX/`). No es un sistema para un cliente.
 
 ## Cómo está armado (archivos principales)
-- `index.html` — TODA la app actual (HTML + CSS + JS en un solo archivo, ~1,6 MB). Versión visible en el título: «Party Hub v59».
+- `index.html` — TODA la app actual (HTML + CSS + JS en un solo archivo, ~1,6 MB). Versión visible en el título: «Party Hub v60».
 - `CNAME` — dominio propio.
 - No hay README, ni reglas de base de datos en el repo.
 
